@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Verifica ordine crescente</title>
+</head>
+<body>
+
+  <h2>Controlla se i numeri sono in ordine crescente</h2>
+
+  <input type="number" id="n1" placeholder="Primo numero">
+  <input type="number" id="n2" placeholder="Secondo numero">
+  <input type="number" id="n3" placeholder="Terzo numero">
+  <input type="number" id="n4" placeholder="Quarto numero">
+
+  <br><br>
+
+  <button onclick="controlla()">Verifica</button>
+
+  <p id="risultato"></p>
+
+  <script>
+    function controlla() {
+      let n1 = parseInt(document.getElementById("n1").value);
+      let n2 = parseInt(document.getElementById("n2").value);
+      let n3 = parseInt(document.getElementById("n3").value);
+      let n4 = parseInt(document.getElementById("n4").value);
+
+      if (n1 < n2 && n2 < n3 && n3 < n4) {
+        document.getElementById("risultato").innerHTML = "I numeri sono in ordine crescente";
+      } else {
+        document.getElementById("risultato").innerHTML = "I numeri NON sono in ordine crescente";
+      }
+    }
+  </script>
+
+</body>
+</html>
